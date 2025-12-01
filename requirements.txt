@@ -1,0 +1,5 @@
+aiogram==3.3.0
+SQLAlchemy==1.4.51
+aiosqlite==0.17.0
+python-dotenv==1.0.0
+tzdata
